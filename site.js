@@ -247,7 +247,7 @@ const GAMES = [
     sum: "Sing a throwback favourite to close the night.",
     art: "karaoke",
     html: LI([
-      "Hop on this YouTube playlist - https://youtube.com/playlist?list=PLRkB2r3NNP40&si=tiFzqmxns2cmfxQ7",
+      ""Hop on this YouTube playlist - "https://youtube.com/playlist?list=PLRkB2r3NNP40&si=tiFzqmxns2cmfxQ7",
       "Pick a song, grab the mic, give it your all",
       "No scoring, pure vibes, backup dancers welcome",
       "Group chorus on the final song",
