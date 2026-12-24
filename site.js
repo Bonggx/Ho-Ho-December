@@ -276,7 +276,7 @@ const PAGES = [
           `<p class="big">10 mins</p>` +
           LI([
             "Drinks, small chops, find a seat",
-            "Minimal use of phones, emergencies excepted",
+            "Start wrapping the phone addiction up",
             "Playlist on, vibes up",
           ]),
       },
@@ -286,7 +286,7 @@ const PAGES = [
         art: "briefing",
         html:
           LI([
-            "Minimal use of phones, emergencies excepted",
+            "Minimal use of phones, memories and emergencies excepted",
             "The host’s word is final",
             "One voice at a time, respect the mic",
             "Everybody plays, no spectators",
