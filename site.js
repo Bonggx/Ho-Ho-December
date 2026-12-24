@@ -218,7 +218,7 @@ const GAMES = [
     sum: "Three minutes each to share your presentation.",
     art: "present",
     html:
-      `<p class="big">3 mins each</p><p>Presentations received will play from Google Drive: [Drive link to come].</p>` +
+      `<p class="big">3 mins each</p><p>Presentations will play from this Google Drive: [Drive link].</p>` +
       LI(["Bell rings at 2:30, wrap up by 3:00", "Applause is mandatory"]),
   },
   {
@@ -247,7 +247,7 @@ const GAMES = [
     sum: "Sing a throwback favourite to close the night.",
     art: "karaoke",
     html: LI([
-      "Playlist link to be shared: [Spotify link to come]",
+      "Hop on this YouTube playlist - https://youtube.com/playlist?list=PLRkB2r3NNP40&si=tiFzqmxns2cmfxQ7",
       "Pick a song, grab the mic, give it your all",
       "No scoring, pure vibes, backup dancers welcome",
       "Group chorus on the final song",
