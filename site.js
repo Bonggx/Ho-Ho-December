@@ -114,7 +114,7 @@ const blk=b=>`<section class="blk${b.stack?" stack":""}"><div class="txt"><p cla
 const header=()=>`<header><a class="logo" href="index.html">Ho-Ho-Ho!</a><nav><a href="${href("plans")}">Plan</a><a href="${href("order")}">Game list</a><a href="${href("recap")}">Recap</a><a href="${href("dump")}">Upload</a></nav></header>`;
 const footer=()=>`<footer>© 2026 Bong. All rights reserved.</footer>`;
 function home(){
-  document.body.innerHTML=`<div class="hero home"><div class="cf" id="cf"></div><div class="tx"><p class="k">Game Night x New Year · 30th Dec - 1st Jan · Aberdeen, Scotland.</p>
+  document.body.innerHTML=`<div class="hero home"><div class="cf" id="cf"></div><div class="tx"><p class="k">Game Night · 30th Dec · Aberdeen, Scotland.</p>
   <h1><span style="--i:0">Ho-</span><span style="--i:1">Ho-</span><span style="--i:2">Ho,</span><br><span style="--i:3">Let</span> <span style="--i:4">the</span> <span style="--i:5">Games</span> <span style="--i:6">Go!</span></h1>
   <p class="sub">Secret Santa · Spelling Bee · Limbo · Karaoke · Chaos</p>
   <div class="cta"><a class="btn" href="${href("plans")}">Start the night</a></div>
