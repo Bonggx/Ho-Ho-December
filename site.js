@@ -45,8 +45,17 @@ const GAMES=[
   html:LI(["Numbers go in the bowl, each guest draws one","The number matches a gift on the table","Open in number order, one steal allowed per gift","No peeking at the label, no trading in secret"])},
  {id:"missions",t:"9 In-House Missions",sum:"Nine in-house missions to complete all night.",all:1,stack:1,
   html:`<div class="grid g3" id="missions">${MISSIONS.map((m,i)=>`<div class="c"><b>${i+1}.</b> ${m}</div>`).join("")}</div><p class="song">Proof by photo. Most missions done wins.</p>`},
- {id:"karaoke",t:"Karaoke Nostalgia Hour",sum:"Sing a throwback favourite to close the night.",art:"karaoke",
-  html:LI(["Playlist link to be shared: [Spotify link to come]","Pick a song, grab the mic, give it your all","No scoring, pure vibes, backup dancers welcome","Group chorus on the final song"])}
+ {id: "karaoke",
+    t: "Karaoke Nostalgia Hour",
+    sum: "Sing a throwback favourite to close the night.",
+    art: "karaoke",
+    html: LI([
+      'Hop on this YouTube playlist - <a href="https://youtube.com/playlist?list=PLRkB2r3NNP40&si=tiFzqmxns2cmfxQ7" target="_blank" rel="noopener">https://youtube.com/playlist?list=PLRkB2r3NNP40&si=tiFzqmxns2cmfxQ7</a>',
+      "Pick a song, grab the mic, give it your all",
+      "No scoring, pure vibes, backup dancers welcome",
+      "Group chorus on the final song",
+    ]),
+  },
 ];
 const PAGES=[
  {id:"plans",t:"The Plan",blocks:[
