@@ -116,7 +116,7 @@ const footer=()=>`<footer>© 2026 Bong. All rights reserved.</footer>`;
 function home(){
   document.body.innerHTML=`<div class="hero home"><div class="cf" id="cf"></div><div class="tx"><p class="k">Game Night · 30th Dec · Aberdeen, Scotland.</p>
   <h1><span style="--i:0">Ho-</span><span style="--i:1">Ho-</span><span style="--i:2">Ho,</span><br><span style="--i:3">Let</span> <span style="--i:4">the</span> <span style="--i:5">Games</span> <span style="--i:6">Go!</span></h1>
-  <p class="sub">Secret Santa · Spelling Bee · Limbo · Karaoke · Chaos</p>
+  <p class="sub">Secret Santa · Games · Karaoke · Chaos</p>
   <div class="cta"><a class="btn" href="${href("plans")}">Start the night</a></div>
   <div class="cta"><a class="btn alt" href="${href("plans")}">The Plan</a><a class="btn alt" href="${href("santa")}">Secret Santa</a><a class="btn alt" href="${href("order")}">Game List</a><a class="btn alt" href="${href("recap")}">Year’s Recap</a><a class="btn alt" href="${href("dump")}">Snap It, Send It</a></div>
   <p class="pill">Dress: festive. Ego: left at the door.</p></div>${ART.cover()}</div>`+footer();
