@@ -66,7 +66,7 @@ const PAGES=[
  {id:"order",t:"Game list",custom:"order"},
  ...GAMES.map(g=>({id:g.id,t:g.t,game:g})),
  {id:"recap",t:"Year’s Recap",custom:"recap"},
- {id:"dump",t:"Snap Am, Send Am",blocks:[{k:"After the recap · memory drop zone",h:"Snap Am, Send Am",art:"memories",html:DUMP}]}
+ {id:"dump",t:"Snap It, Send It",blocks:[{k:"After the recap · memory drop zone",h:"Snap Am, Send Am",art:"memories",html:DUMP}]}
 ];
 const href=id=>id==="home"?"index.html":"page.html?p="+id;
 const blk=b=>`<section class="blk${b.stack?" stack":""}"><div class="txt"><p class="k">${b.k}</p><h2>${b.h}</h2>${b.html}</div>${b.art?`<div class="art">${ART[b.art]()}</div>`:""}</section>`;
@@ -77,7 +77,7 @@ function home(){
   <h1><span style="--i:0">Ho-</span><span style="--i:1">Ho-</span><span style="--i:2">Ho,</span><br><span style="--i:3">Let</span> <span style="--i:4">the</span> <span style="--i:5">Games</span> <span style="--i:6">Go!</span></h1>
   <p class="sub">Secret Santa · Spelling Bee · Limbo · Karaoke · Chaos</p>
   <div class="cta"><a class="btn" href="${href("plans")}">Start the night</a></div>
-  <div class="cta"><a class="btn alt" href="${href("plans")}">The Plan</a><a class="btn alt" href="${href("santa")}">Secret Santa</a><a class="btn alt" href="${href("order")}">Game List</a><a class="btn alt" href="${href("recap")}">Year’s Recap</a><a class="btn alt" href="${href("dump")}">Snap Am, Send Am</a></div>
+  <div class="cta"><a class="btn alt" href="${href("plans")}">The Plan</a><a class="btn alt" href="${href("santa")}">Secret Santa</a><a class="btn alt" href="${href("order")}">Game List</a><a class="btn alt" href="${href("recap")}">Year’s Recap</a><a class="btn alt" href="${href("dump")}">Snap It, Send It</a></div>
   <p class="pill">Dress: festive. Ego: left at the door.</p></div>${ART.cover()}</div>`+footer();
   confetti(document.getElementById("cf"));
 }
