@@ -1019,3 +1019,63 @@ footer {
     sans-serif;
   color: #b0185f;
 }
+/* ===== V4: poll controls, bee, mult, and mobile ===== */
+html{-webkit-text-size-adjust:100%}
+body{overflow-wrap:anywhere}
+img,svg,video{max-width:100%}
+.txt{flex:1 1 280px}
+.art{flex:1 1 260px;min-width:0}
+header{flex-wrap:wrap;gap:8px 14px}
+nav{max-width:100%;padding-bottom:2px}
+.btn{max-width:100%;white-space:normal;text-align:center;line-height:1.2}
+.btn.small{padding:6px 14px;font-size:14px}
+.rh{font:700 24px Fredoka,sans-serif;color:#6d2fb5;margin:22px 0 8px}
+.ctrl{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;padding-top:12px;border-top:2px dashed #cdb4ff}
+.res{margin:0;padding-left:1.3em;font-size:16px}
+.res li{margin:6px 0}
+.col{position:relative}
+.col .del{display:flex;position:absolute;top:-8px;right:-4px;width:26px;height:26px;border-radius:50%;background:#b0185f;color:#fffaf6;border:2px solid #3a1d5c;font:700 18px/1 Fredoka,sans-serif;align-items:center;justify-content:center;z-index:2;cursor:pointer}
+.col .tag{white-space:normal;text-align:center;line-height:1.1}
+.brow{display:flex;gap:8px;flex-wrap:wrap}
+.gbee{grid-template-columns:repeat(auto-fill,minmax(68px,1fr))}
+.bx{padding:12px 4px;font-size:22px}
+.bx.live{font-size:22px}
+.bword{font:700 clamp(30px,9vw,60px)/1.1 Fredoka,sans-serif;color:#6d2fb5;background:#fff1a8;border:3px solid #3a1d5c;border-radius:20px;text-align:center;padding:14px 10px;margin:10px 0;overflow-wrap:anywhere}
+.bword:empty{display:none}
+.tbar i{transition:width .3s linear}
+.cw{overflow-wrap:anywhere}
+.mboard{padding-left:1.4em}
+.mrush .status{margin:8px 0}
+.mrush .rh{text-align:left}
+.pill,.song{max-width:100%;border-radius:18px}
+@media (max-width:600px){
+  body{font-size:17px}
+  .blk{padding:18px;gap:18px;border-radius:22px;width:calc(100% - 20px);margin:22px auto}
+  .hero{padding:16px 12px;margin-top:14px}
+  .cta .btn{flex:1 1 auto}
+  .nextbar{padding:0 10px}
+  .nextbar .btn{flex:1 1 100%}
+  th,td{padding:8px 6px}
+  table{font-size:14px}
+  .qp{width:38px;height:38px;font-size:15px}
+  .col{flex:1 0 64px}
+  .col .cnt{font-size:24px}
+  .col .av{width:40px;height:40px;font-size:18px}
+  .col .nm{font-size:13px}
+  .col .tag{font-size:10px;padding:2px 6px}
+  .barwrap{height:210px}
+  .big{font-size:36px}
+  .cw{padding:22px 10px}
+  .join input{flex:1 1 100%}
+  .mrow input{width:100%}
+  .mq{font-size:clamp(38px,15vw,64px)}
+  .bt{font-size:20px}
+  .memo{padding:12px 14px}
+}
+@media (max-width:400px){
+  h1,.hero.home h1{font-size:42px}
+  h2{font-size:28px}
+  .logo{font-size:19px}
+  nav a{font-size:13px;padding:5px 10px}
+  .gbee{grid-template-columns:repeat(auto-fill,minmax(58px,1fr))}
+}
