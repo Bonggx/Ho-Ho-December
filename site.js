@@ -1,9 +1,9 @@
-/* site.js: page content, routing, next buttons, photo wall, charades tool */
+/* page content, routing, next buttons, photo wall, charades tool */
 const LI=a=>"<ul>"+a.map(x=>`<li>${x}</li>`).join("")+"</ul>";
 const BEE="Mnemonic Rhythm Conscientious Bureaucracy Entrepreneur Pharaoh Questionnaire Maintenance Occurrence Embarrassment Liaison Millennium Silhouette Surveillance Idiosyncrasy Cemetery Fluorescent Hierarchy Mischievous Pneumonia Rendezvous Acquaintance Camaraderie Dilemma Gauge Harass Judgment Kaleidoscope Necessary Accommodate".split(" ");
 const WORDS=["Jollof rice","Owambe","Okada","Agbada","Suya","Danfo bus","Gele","Nollywood","Ankara","Small chops","Santa Claus","Christmas tree","Karaoke","Limbo","Spelling bee","Secret Santa","Zobo","Pounded yam","Generator","NEPA light","Lagos traffic","Moi moi","Puff puff","Wedding photographer","Bridesmaid","Selfie","Chin chin","Jingle bells","Dancing","Haircut"];
 const MISSIONS=["Selfie with the oldest item in the house","Make someone laugh out loud in the kitchen","Teach a guest a dance move","Swap an accessory for 30 mins","Recreate a dramatic Nollywood stare, photo proof","Find 3 guests who share your birth month","Serve a drink in your best waiter voice","Get someone’s most embarrassing story","Group photo of 5 in a silly pose"];
-/* ---- the games, in running order ---- */
+/* ---- the games list ---- */
 const MEMO=`<div class="memo"><b>Memory Mode: ON</b><p>Snap it, film it, share it! Make as many memories as you can tonight. Every laugh, limbo and off-key note goes into our memory keep.</p></div>`;
 /* ===== MEMORY UPLOAD: Google Drive folder and its QR code ===== */
 const DRIVE_LINK="https://drive.google.com/drive/folders/1WoOsDNZzkKRbylCboCplqJ4gxRB3Vtro";
@@ -128,11 +128,11 @@ function orderPage(){
   const rows=GAMES.map((g,i)=>`<tr><td>${g.all?"All night":i+1-(GAMES.slice(0,i).filter(x=>x.all).length)}</td><td><a href="${href(g.id)}">${g.t}</a></td><td>${g.sum}</td></tr>`).join("");
   return `<section class="blk stack"><div class="txt"><p class="k">Games proper · warm-up, then peak, then finale</p><h2>Game list</h2><p>Tap a game to open its page and read the full rules.</p><div style="overflow-x:auto"><table><tr><th>#</th><th>Game</th><th>In one line</th></tr>${rows}</table></div></div></section>`;
 }
-/* ===== YEAR'S RECAP: put your video at video/recap.mp4, or change the name here ===== */
+/* ===== YEAR'S RECAP ===== */
 const RECAP_VIDEO="video/recap.mp4";
 const POSTER="data:image/svg+xml,"+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720"><rect width="1280" height="720" fill="#fff1a8"/><circle cx="640" cy="320" r="90" fill="#ff9ec7" stroke="#3a1d5c" stroke-width="8"/><path d="M610,270 L610,370 L695,320Z" fill="#3a1d5c"/><text x="640" y="520" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="54" fill="#3a1d5c">Your Year’s Recap video goes here</text><text x="640" y="590" text-anchor="middle" font-family="sans-serif" font-size="34" fill="#a0246a">Save it as video/recap.mp4</text></svg>`);
 function recapPage(){
-  return `<section class="blk stack"><div class="txt"><p class="k">Our memory keep</p><h2>Year’s Recap</h2><div class="vid"><video controls playsinline preload="metadata" poster="${POSTER}"><source src="${RECAP_VIDEO}" type="video/mp4"></video></div><p class="status">Placeholder: until you add the file, the yellow poster shows.</p></div></section>`;
+  return `<section class="blk stack"><div class="txt"><p class="k">This year...</p><h2>Year’s Recap</h2><div class="vid"><video controls playsinline preload="metadata" poster="${POSTER}"><source src="${RECAP_VIDEO}" type="video/mp4"></video></div><p class="status">Watch and grin ear to ear</p></div></section>`;
 }
 function initBee(){
   const $=id=>document.getElementById(id),boxes=[...document.querySelectorAll(".bx")],fill=$("tfill"),T=30,db=getDB();
