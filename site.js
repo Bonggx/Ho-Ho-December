@@ -221,7 +221,7 @@ const GAMES = [
     sum: "Three minutes each to share your presentation.",
     art: "present",
     html:
-      `<p class="big">3 mins each</p><p>Presentations received will play from our Google Drive folder.</p><div class="cta"><a class="btn" href="${PRESENT_LINK}" target="_blank" rel="noopener">Open the presentations folder</a></div>` +
+      `<p class="big">3 mins each</p><p>Presentations will play from the Google Drive folder below.</p><div class="cta"><a class="btn" href="${PRESENT_LINK}" target="_blank" rel="noopener">Open the presentations folder</a></div>` +
       LI(["Bell rings at 2:30, wrap up by 3:00", "Applause is mandatory"]),
   },
   {
