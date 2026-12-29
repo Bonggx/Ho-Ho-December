@@ -130,7 +130,10 @@ function orderPage(){
 }
 /* ===== YEAR'S RECAP ===== */
 const RECAP_VIDEO="video/recap.mp4";
-const POSTER="data:image/svg+xml,"+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720"><rect width="1280" height="720" fill="#fff1a8"/><circle cx="640" cy="320" r="90" fill="#ff9ec7" stroke="#3a1d5c" stroke-width="8"/><path d="M610,270 L610,370 L695,320Z" fill="#3a1d5c"/><text x="640" y="520" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="54" fill="#3a1d5c">Your Year’s Recap video goes here</text><text x="640" y="590" text-anchor="middle" font-family="sans-serif" font-size="34" fill="#a0246a">Save it as video/recap.mp4</text></svg>`);
+const POSTER="data:image/svg+xml,"+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720"><rect width="1280" height="720" fill="#fff1a8"/><circle cx="640" cy="360" r="110" fill="#ff9ec7" stroke="#3a1d5c" stroke-width="8"/><path d="M605,300 L605,420 L710,360Z" fill="#3a1d5c"/></svg>`);
+function recapPage(){
+  return `<section class="blk stack"><div class="txt"><p class="k">Our memory keep</p><h2>Year’s Recap</h2><div class="vid"><video controls playsinline preload="metadata" poster="${POSTER}"><source src="${RECAP_VIDEO}" type="video/mp4"></video></div></div></section>`;
+}
 function recapPage(){
   return `<section class="blk stack"><div class="txt"><p class="k">This year...</p><h2>Year’s Recap</h2><div class="vid"><video controls playsinline preload="metadata" poster="${POSTER}"><source src="${RECAP_VIDEO}" type="video/mp4"></video></div><p class="status">Watch and grin ear to ear</p></div></section>`;
 }
