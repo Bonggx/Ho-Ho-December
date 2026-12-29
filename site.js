@@ -135,7 +135,7 @@ function recapPage(){
   return `<section class="blk stack"><div class="txt"><p class="k">Our memory keep</p><h2>Year’s Recap</h2><div class="vid"><video controls playsinline preload="metadata" poster="${POSTER}"><source src="${RECAP_VIDEO}" type="video/mp4"></video></div></div></section>`;
 }
 function recapPage(){
-  return `<section class="blk stack"><div class="txt"><p class="k">This year...</p><h2>Year’s Recap</h2><div class="vid"><video controls playsinline preload="metadata" poster="${POSTER}"><source src="${RECAP_VIDEO}" type="video/mp4"></video></div><p class="status">Watch and grin ear to ear</p></div></section>`;
+  return `<section class="blk stack"><div class="txt"><p class="k">Ear to Ear Grins?</p><h2>Year’s Recap</h2><div class="vid"><video controls playsinline preload="metadata" poster="${POSTER}"><source src="${RECAP_VIDEO}" type="video/mp4"></video></div></div></section>`;
 }
 function initBee(){
   const $=id=>document.getElementById(id),boxes=[...document.querySelectorAll(".bx")],fill=$("tfill"),T=30,db=getDB();
