@@ -356,7 +356,7 @@ function orderPage() {
   return `<section class="blk stack"><div class="txt"><p class="k">Games proper · warm-up, then peak, then finale</p><h2>Game list</h2><p>Tap a game to open its page and read the full rules.</p><div style="overflow-x:auto"><table><tr><th>#</th><th>Game</th><th>In one line</th></tr>${rows}</table></div></div></section>`;
 }
 /* ===== YEAR'S RECAP ===== */
-const RECAP_VIDEO = "video/recap.mp4";
+const RECAP_VIDEO = "video/recap.mp4.mov";
 const POSTER =
   "data:image/svg+xml," +
   encodeURIComponent(
